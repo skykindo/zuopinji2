@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI 创意与自动化工作流作品集</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom styles */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-50">
+  <!-- Page wrapper -->
+  <div class="min-h-screen flex flex-col">
+    <!-- =================== Header / Hero =================== -->
+    <!-- Hero section -->
+    <header id="hero" class="border-b border-slate-800 bg-gradient-to-b from-slate-950 via-slate-950 to-slate-900">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+        <!-- Top nav -->
+        <div class="flex items-center justify-between mb-10">
+          <div class="flex items-center gap-2">
+            <div class="h-8 w-8 rounded-xl bg-gradient-to-tr from-indigo-500 via-sky-400 to-cyan-300 shadow-lg shadow-sky-500/40"></div>
+            <span class="text-sm font-semibold tracking-[0.2em] text-slate-300 uppercase">
+              AI Portfolio
+            </span>
+          </div>
+          <nav class="hidden md:flex gap-6 text-sm text-slate-300">
+            <a href="#skills" class="hover:text-sky-400 transition-colors">能力概览</a>
+            <a href="#projects" class="hover:text-sky-400 transition-colors">项目案例</a>
+            <a href="#about" class="hover:text-sky-400 transition-colors">关于与联系</a>
+          </nav>
+        </div>
+
+        <div class="flex flex-col md:flex-row items-center gap-10 md:gap-14">
+          <!-- Hero text -->
+          <div class="flex-1 space-y-6">
+            <p class="inline-flex items-center gap-2 rounded-full bg-slate-900/70 border border-slate-700 px-3 py-1 text-xs text-slate-300">
+              <span class="inline-block h-2 w-2 rounded-full bg-emerald-400"></span>
+              可落地的 AI 实战项目展示
+            </p>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-slate-50">
+              AI 创意与自动化工作流设计
+            </h1>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
+              专注 AI 视频创作和 Coze 工作流，一站式展示我的实战案例。通过可复制的自动化流程和 AIGC 能力，帮助团队快速验证想法、提升效率。
+            </p>
+
+            <!-- Hero tags -->
+            <div class="flex flex-wrap gap-2">
+              <span class="text-xs sm:text-sm rounded-full border border-sky-500/60 bg-sky-500/10 px-3 py-1 text-sky-300">
+                AI 视频
+              </span>
+              <span class="text-xs sm:text-sm rounded-full border border-violet-500/60 bg-violet-500/10 px-3 py-1 text-violet-300">
+                Coze 工作流
+              </span>
+              <span class="text-xs sm:text-sm rounded-full border border-cyan-500/60 bg-cyan-500/10 px-3 py-1 text-cyan-300">
+                AIGC 应用落地
+              </span>
+            </div>
+
+            <!-- Hero CTA -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#projects" class="inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-sky-500/40 hover:bg-sky-400 transition-colors">
+                查看项目案例
+              </a>
+              <a href="#about" class="text-sm text-slate-300 hover:text-sky-400 transition-colors">
+                了解我的背景 →
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero image placeholder -->
+          <div class="flex-1 w-full">
+            <div class="relative rounded-3xl border border-slate-700 bg-slate-900/70 p-4 sm:p-6 shadow-xl shadow-sky-900/40">
+              <div class="aspect-video w-full rounded-2xl overflow-hidden shadow-2xl">
+                <img src="Brain.png" alt="AI Brain Technology" class="w-full h-full object-cover img-hover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- =================== Main =================== -->
+    <main class="flex-1">
+      <!-- =================== Skills / What I Do =================== -->
+      <!-- Skills section -->
+      <section id="skills" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+                能力概览 · What I Do
+              </h2>
+              <p class="mt-2 text-sm text-slate-400 max-w-xl">
+                围绕内容创作与自动化效率提升，我将 AI 工具拆解成可复用、可落地的解决方案，从创意到执行形成完整闭环。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <!-- Card A: AI video -->
+            <article class="group rounded-2xl border border-slate-800 bg-slate-900/70 p-5 sm:p-6 hover:border-sky-500/60 hover:shadow-xl hover:shadow-sky-900/40 transition-all">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-sky-500 to-cyan-400 flex items-center justify-center text-slate-950 text-lg font-semibold">
+                  🎬
+                </div>
+                <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+                  AI 视频创作
+                </h3>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                我把视频生产当成“产品交付链路”来设计：从需求/目标受众出发，产出脚本与分镜，再用 AIGC 工具完成画面、配音与剪辑，确保成片能清晰传达信息。
+              </p>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                擅长把抽象主题转成可执行的镜头语言与提示词模板，控制风格一致性与节奏
+              </p>
+              <p class="text-xs text-slate-400">
+                输出物不仅是视频成片，还包含可复用的：分镜表、提示词模板、素材命名规范与复盘记录，便于迭代与规模化生产。
+              </p>
+            </article>
+
+            <!-- Card B: Coze workflow -->
+            <article class="group rounded-2xl border border-slate-800 bg-slate-900/70 p-5 sm:p-6 hover:border-violet-500/60 hover:shadow-xl hover:shadow-violet-900/40 transition-all">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-violet-500 to-fuchsia-400 flex items-center justify-center text-slate-950 text-lg font-semibold">
+                  ⚙️
+                </div>
+                <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+                  Coze 工作流自动化
+                </h3>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                将高频重复任务产品化：把“输入 → 处理 → 输出”的流程拆解为可复用工作流（如一键生成命理视频、内容批量生产、信息整理），让非技术用户也能一键完成。
+              </p>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                注重稳定性与可维护：定义输入校验、异常兜底、输出格式约束；通过节点职责划分、提示词版本管理与样例对齐，减少幻觉与不确定性。
+              </p>
+              <p class="text-xs text-slate-400">
+                支持与外部工具联动（剪映小助手），把结果沉淀为可追踪数据与资产，形成“生成—发布—复盘”的闭环。
+              </p>
+            </article>
+
+            <!-- Card C: Optional general AIGC / automation -->
+            <article class="group rounded-2xl border border-slate-800 bg-slate-900/70 p-5 sm:p-6 hover:border-cyan-500/60 hover:shadow-xl hover:shadow-cyan-900/40 transition-all">
+              <div class="flex items-center gap-3 mb-4">
+                <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-emerald-400 flex items-center justify-center text-slate-950 text-lg font-semibold">
+                  🧠
+                </div>
+                <h3 class="text-base sm:text-lg font-semibold text-slate-50">
+                  AI 产品化与智能体设计
+                </h3>
+              </div>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                擅长将复杂需求拆解为可交付的 AI 能力模块：从用户输入设计、信息结构化，到生成策略与输出模板，形成可复用的流程而非一次性 Demo。
+              </p>
+              <p class="text-sm text-slate-300 leading-relaxed mb-3">
+                以“用户能直接使用”为目标设计结果：输出结构清晰、可执行、可复制，并支持在不同场景下做个性化适配（语气、长度、格式、优先级等）。
+              </p>
+              <p class="text-xs text-slate-400">
+                重视稳定性与边界控制：对异常/缺失输入提供容错与提示；通过规则与格式约束提升一致性；对敏感内容设定安全口径，并为后续扩展与数据沉淀预留接口。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================== Projects Overview =================== -->
+      <!-- Projects overview section -->
+      <section id="projects" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950/95">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+                项目案例 · Projects
+              </h2>
+              <p class="mt-2 text-sm text-slate-400 max-w-xl">
+                以下是四个代表我能力的实战项目，覆盖 AI 视频创作、Coze 一键工作流与两个可直接体验的 Coze Agent。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-2">
+            <!-- Project card 1: AI video -->
+            <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-6 hover:border-sky-500/70 hover:shadow-xl hover:shadow-sky-900/40 transition-all">
+              <div>
+                <h3 class="text-lg font-semibold text-slate-50 mb-2">
+                  AI 视频项目
+                </h3>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                  掌握从文案分镜到 AI 绘图、视频生成及后期剪辑的全链路技术，具备独立产出高质量 AI 视觉作品的实战经验与审美标准。
+                </p>
+                <p class="text-xs text-slate-400">
+          
+                </p>
+              </div>
+              <div class="mt-5">
+                <a href="#ai-video-detail" class="inline-flex items-center justify-center rounded-full bg-sky-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-sky-400 transition-colors">
+                  查看详情 · AI 视频
+                </a>
+              </div>
+            </article>
+
+            <!-- Project card 2: Coze workflow -->
+            <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-6 hover:border-violet-500/70 hover:shadow-xl hover:shadow-violet-900/40 transition-all">
+              <div>
+                <h3 class="text-lg font-semibold text-slate-50 mb-2">
+                  Coze 一键工作流项目
+                </h3>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                  展示一个视频自动生成的 Coze 工作流，将原本多步骤的人工操作整合为“一键触发”的自动化流程。每个视频可节省2-3天人力时间，并且减少错误率，并且可扩展接入各个平台
+                </p>
+                <p class="text-xs text-slate-400">
+                  
+                </p>
+              </div>
+              <div class="mt-5">
+                <a href="#coze-workflow-detail" class="inline-flex items-center justify-center rounded-full bg-violet-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-violet-400 transition-colors">
+                  查看详情 · Coze 工作流
+                </a>
+              </div>
+            </article>
+
+            <!-- Project card 3: Job assistant agent -->
+            <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-6 hover:border-emerald-500/70 hover:shadow-xl hover:shadow-emerald-900/40 transition-all">
+              <div>
+                <h3 class="text-lg font-semibold text-slate-50 mb-2">
+                  Coze Agent · 求职助手
+                </h3>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                  用于对比招聘 JD 与个人简历，自动识别差距点并给出可执行的优化建议，支持岗位定制化介绍以及模拟面试
+                </p>
+                <p class="text-xs text-slate-400">
+                  
+                </p>
+              </div>
+              <div class="mt-5">
+                <a href="#coze-job-assistant-detail" class="inline-flex items-center justify-center rounded-full bg-emerald-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-emerald-400 transition-colors">
+                  查看详情 · 求职助手
+                </a>
+              </div>
+            </article>
+
+            <!-- Project card 4: Bazi assistant agent -->
+            <article class="group flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-6 hover:border-fuchsia-500/70 hover:shadow-xl hover:shadow-fuchsia-900/40 transition-all">
+              <div>
+                <h3 class="text-lg font-semibold text-slate-50 mb-2">
+                  Coze Agent · 八字命理助手
+                </h3>
+                <p class="text-sm text-slate-300 leading-relaxed mb-4">
+                  输入出生信息后，生成八字排盘与基础解读，可进一步扩展为流年分析、性格画像与建议输出的结构化报告。
+                </p>
+                <p class="text-xs text-slate-400">
+                  
+                </p>
+              </div>
+              <div class="mt-5">
+                <a href="#coze-bazi-assistant-detail" class="inline-flex items-center justify-center rounded-full bg-fuchsia-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-fuchsia-400 transition-colors">
+                  查看详情 · 八字命理助手
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================== Project Details =================== -->
+      <!-- AI Video project detail section -->
+      <section id="ai-video-detail" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="flex flex-col gap-3">
+            <p class="text-xs font-semibold tracking-[0.2em] text-sky-400 uppercase">
+              Project 01
+            </p>
+            <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+              【深坑计划】
+            </h2>
+            <p class="text-sm text-slate-400 max-w-2xl">
+              通过 AI 视频形式快速产出VR电影级的产品
+            </p>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-2 items-start">
+            <!-- Left: video placeholder -->
+            <div class="space-y-3">
+              <div class="relative rounded-2xl border border-slate-800 bg-slate-900/70 p-3 sm:p-4">
+                <div class="aspect-video w-full rounded-xl bg-black/80 flex items-center justify-center text-xs sm:text-sm text-slate-300 border border-slate-700">
+                  <span class="px-4 text-center leading-relaxed">
+                    这里是视频播放器区域占位<br />
+                    你可以使用 &lt;video&gt; 标签或嵌入 B 站 / YouTube iframe<br />
+                    建议：16:9 比例，分辨率不低于 1080p
+                  </span>
+                </div>
+                <!-- Example video tag placeholder -->
+                <!-- 在这里替换 src 为你的视频文件链接 -->
+                <video class="mt-3 w-full rounded-lg border border-slate-800" controls>
+                  <source src="" type="video/mp4" />
+                  您的浏览器不支持视频播放，请使用上方占位区域嵌入外部视频链接。
+                </video>
+              </div>
+              <p class="text-[11px] text-slate-500">
+                【提示】实际使用时，可以仅保留 &lt;video&gt; 标签，或删除它，改用 B 站 / YouTube iframe 代码替换上方占位区域。
+              </p>
+            </div>
+
+            <!-- Right: text details -->
+            <div class="space-y-5 text-sm text-slate-200 leading-relaxed">
+              <!-- Background -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【项目背景】
+                </h3>
+                <p class="text-slate-300">
+                  VR大空间产品的片尾彩蛋，为了引出第二季的剧情
+                </p>
+              </div>
+
+              <!-- Role -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【我的角色】
+                </h3>
+                <p class="text-slate-300">
+                  负责整体创意、剧本撰写、分镜设计，使用 AI 工具生成分镜和视频，并在后期剪辑中进行节奏与字幕优化。
+                </p>
+              </div>
+
+              <!-- Tools -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【使用工具】
+                </h3>
+                <p class="text-slate-300">
+                  GPT、RunningHub、TTS、suno、即梦、剪映 等。
+                </p>
+              </div>
+
+              <!-- Solution steps -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【解决方案 · 制作流程】
+                </h3>
+                <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                  <li>
+                    撰写剧本与分镜，并使用 GPT 辅助优化文案表达与节奏。
+                  </li>
+                  <li>
+                    在Runninghub中,根据角色设定,生成6视图。
+                  </li>
+                  <li>
+                    在Runninghub中,根据分镜设定，设计提示词，制作分镜图。
+                  </li>
+                  <li>
+                    设计视频提示词,并在即梦中使用seedance模型,生成视频导入剪辑软件，完成节奏剪辑、字幕与配乐，输出多平台适配版本。
+                  </li>
+                  <li>
+                    使用TTS生成配音、suno生成背景音乐,最后把视频导入剪辑软件,进行剪辑,输出最终版本。
+                  </li>
+                </ol>
+              </div>
+
+              <!-- Challenges -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【难点与优化】
+                </h3>
+                <p class="text-slate-300">
+                    1.视频生图不符合预期，生成首帧和尾帧，更好的控制视频生图效果
+                    2.视频节奏生硬的问题，增加分镜，更完善的交代故事，再有剪辑辅助增加过度效果
+                    3.口型与配音对不齐等问题，以及通过提示词、
+                </p>
+              </div>
+
+              <!-- Result -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【结果与价值】
+                </h3>
+                <p class="text-slate-300">
+                  完善了整体剧情，为第二季内容做了铺垫
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coze workflow project detail section -->
+      <section id="coze-workflow-detail" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950/95">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="flex flex-col gap-3">
+            <p class="text-xs font-semibold tracking-[0.2em] text-violet-400 uppercase">
+              Project 02
+            </p>
+            <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+              一键生成多平台内容工作流
+            </h2>
+            <p class="text-sm text-slate-400 max-w-2xl">
+              将原本需要设计台词、分镜、配音、剪辑，压缩到几分钟内全自动完成的工作流。
+            </p>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-2 items-start">
+            <!-- Left: image / screenshot placeholders -->
+            <div class="space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <img src="auto_video1.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="auto_video2.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="auto_video3.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="auto_video4.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: text details -->
+            <div class="space-y-5 text-sm text-slate-200 leading-relaxed">
+              <!-- Background -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【项目背景】
+                </h3>
+                <p class="text-slate-300">
+                  在每日需要制作标准化视频内容，但是制作时间过长，需要优化工作流程。
+                </p>
+              </div>
+
+              <!-- Role -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【我的角色】
+                </h3>
+                <p class="text-slate-300">
+                  负责整体流程设计、节点拆解、提示词编写与调优。
+                </p>
+              </div>
+
+              <!-- Tools -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【使用工具】
+                </h3>
+                <p class="text-slate-300">
+                  Coze 工作流、调用剪映小助手API
+                </p>
+              </div>
+
+              <!-- Workflow steps -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【工作流步骤 · 流程设计】
+                </h3>
+                <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                  <li>
+                     国学大师Prompt，用户输入较短的Prompt，生成国学相关文字内容
+                  </li>
+                  <li>
+                    根据文字内容，生成文字生图Prompt
+                  </li>
+                  <li>
+                    根据文生图Prompt生成分镜图
+                  </li>
+                  <li>
+                    调用剪映小助手API，自动完成视频、字幕、音频等制作
+                  </li>
+                </ol>
+              </div>
+
+              <!-- Challenges -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【难点与优化】
+                </h3>
+                <p class="text-slate-300">
+                  保证不同场景下输出稳定、避免模型幻觉、处理异常输入，通过 few-shot 提示词与规则校验来优化效果。
+                </p>
+              </div>
+
+              <!-- Result & scalability -->
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">
+                  【结果与可扩展性】
+                </h3>
+                <p class="text-slate-300">
+                    只需给到简单提示词，就可制作视频，并且将视频制作时间压缩到3分钟以内。
+                </p>
+              </div>
+
+              <!-- Try workflow button placeholder -->
+              <div class="pt-1">
+                <a href="https://www.coze.cn/work_flow?space_id=7582492607788875782&workflow_id=7582506101124415529&force_stay=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full bg-violet-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-violet-400 transition-colors">
+                  试用工作流（打开 Coze）
+                </a>
+                <p class="mt-1 text-[11px] text-slate-500">
+                  
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coze Agent project details section -->
+      <!-- Coze Job assistant agent detail section -->
+      <section id="coze-job-assistant-detail" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="flex flex-col gap-3">
+            <p class="text-xs font-semibold tracking-[0.2em] text-emerald-400 uppercase">
+              Project 03
+            </p>
+            <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+              求职助手（JD 对比 · 简历差距分析）
+            </h2>
+            <p class="text-sm text-slate-400 max-w-2xl">
+              面向求职场景，辅助从“JD → 简历差距点 → 证据与改写建议 → 定制自我介绍 → 模拟面试”全流程
+            </p>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-2 items-start">
+            <!-- Left: screenshots placeholder -->
+            <div class="space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <img src="job_agent1.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="job_agent2.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="job_agent3.png" class="rou4ded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="job_agent1.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+              </div>
+            </div>
+
+            <!-- Right: text details -->
+            <div class="space-y-5 text-sm text-slate-200 leading-relaxed">
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【项目背景】</h3>
+                <p class="text-slate-300">
+                  投递岗位时，JD 结构差异大、关键要求分散（职责/能力/加分项/关键词），不知道自身和岗位的匹配程度
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【我的角色】</h3>
+                <p class="text-slate-300">
+                  定义 MVP 范围与输出结构（JD 结构化卡片、差距与证据、简历改写、面试题与行动清单）；设计对话流程与评估维度（必须/加分/可选）；编写提示词与格式约束，确保建议引用 JD 与简历原文。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【使用工具】</h3>
+                <p class="text-slate-300">
+                  Coze Agent、Coze Workflow、LLM、
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【工作流步骤】</h3>
+                <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                  <li>上传目标岗位 JD截图 与个人简历（doc\docx\pdf）。</li>
+                  <li>解析 JD：抽取职责、硬技能/软技能、加分项，并按“必须/加分/可选”标注优先级与关键词。</li>
+                  <li>解析简历：抽取可证明的项目证据（做了什么/怎么做/结果数据），并映射到 JD 能力项。</li>
+                  <li>输出改写建议：给出可直接替换的经历改写（STAR/量化/关键词覆盖），同时标注“为什么这样改”。</li>
+                  <li>生成面试准备包：定制自我介绍+高概率面试题（含追问）+ 回答框架 + 7 天行动清单+模拟面试；</li>
+                </ol>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【难点与优化】</h3>
+                <p class="text-slate-300">
+                  JD 文本噪音大且写法不一，容易导致解析不稳定；简历建议也容易泛泛而谈。为提升可用性，我用“先结构化再生成”的策略：强制输出字段、要求逐条引用 JD 与简历原句作为证据，并用示例对齐与关键词规则约束格式，从而让建议更可执行、可复盘。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【结果与价值】</h3>
+                <p class="text-slate-300">
+                  把单次投递准备从“反复读 JD + 手改简历 + 自己凑题目”的分散工作，压缩为一次输入后的结构化输出：更快定位能力差距、直接产出可用改写文本，并沉淀多份 JD 的关键词与要求，帮助我用数据方式规划补齐方向与投递优先级。
+                </p>
+              </div>
+
+              <div class="pt-1">
+                <a href="https://www.coze.cn/store/agent/7611479507002130495?bot_id=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full bg-emerald-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-emerald-400 transition-colors">
+                  体验求职助手（打开 Coze）
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coze Bazi assistant agent detail section -->
+      <section id="coze-bazi-assistant-detail" class="py-12 md:py-16 border-b border-slate-800 bg-slate-950/95">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="flex flex-col gap-3">
+            <p class="text-xs font-semibold tracking-[0.2em] text-fuchsia-400 uppercase">
+              Project 04
+            </p>
+            <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+              八字命理助手（排盘 · 解读 · 报告）
+            </h2>
+            <p class="text-sm text-slate-400 max-w-2xl">
+              面向普通用户的轻量算命产品：输入出生信息即可获得结构清晰、温和不恐吓的个性化解读（性格/事业/情感/建议），后续提供“今日/本周/本月运势”复用入口，支持保存与分享。
+            </p>
+          </div>
+
+          <div class="grid gap-8 lg:grid-cols-2 items-start">
+            <!-- Left: screenshots placeholder -->
+            <div class="space-y-4">
+              <div class="grid grid-cols-2 gap-3">
+                <img src="bazi_agent1.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="bazi_agent2.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="bazi_agent3.png" class="rou4ded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+                <img src="bazi_agent4.png" class="rounded-xl border border-slate-800 object-cover aspect-[4/3] img-hover can-zoom">
+              </div>
+            </div>
+
+            <!-- Right: text details -->
+            <div class="space-y-5 text-sm text-slate-200 leading-relaxed">
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【项目背景】</h3>
+                <p class="text-slate-300">
+                  C 端用户对八字与运势的需求往往是“好奇 + 情绪安抚 + 可行动建议”，但传统线上算命体验容易出现八字排盘错误、术语堆砌、结论不可控的问题。我希望用 AI 做一个表达风格统一、边界清晰的算命助手，把复杂命理信息转成普通人能看懂、能照做的建议。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【我的角色】</h3>
+                <p class="text-slate-300">
+                  定义目标用户与 MVP 输出结构（先结论后解释、先安抚后建议）；设计输入表单与容错策略（未知时辰/不确定时间段）；制定表达边界与安全口径（避免绝对化与恐吓式判断）；通过提示词与格式约束提升一致性，让输出更像“产品结果页”而不是随意聊天。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【使用工具】</h3>
+                <p class="text-slate-300">
+                  Coze Agent、LLM、八字排盘算法/第三方排盘数据源；结果卡片生成与保存（长图/Markdown），用于用户回看与分享。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【工作流步骤】</h3>
+                <ol class="list-decimal list-inside space-y-1 text-slate-300">
+                  <li>收集并校验出生信息（日期/时间/是否知道具体时辰）；不确定时提供“时间段/未知”选项并提示影响范围。</li>
+                  <li>生成结构化命理要点（如五行倾向与关键标签），作为后续解读的中间层数据。</li>
+                  <li>按固定模板输出解读结果页：整体画像 → 性格 → 事业/学业 → 情感 → 可行动建议（3–5 条）。</li>
+                  <li>后续提供复用入口：生成“今日/本周/本月运势”与一句提醒 + 1–2 个小行动，并支持保存/分享与免责声明展示。</li>
+                </ol>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【难点与优化】</h3>
+                <p class="text-slate-300">
+                  难点在于：LLM对于八字排盘的准确性不高，需要调用第三方API，以及使用代码来排大运流年，以及对于生死、赌博等法律边界问题的限制
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-semibold text-slate-50 mb-1">【结果与可扩展性】</h3>
+                <p class="text-slate-300">
+                  实现了面向 C 端的一键算命体验：输入门槛低、输出结构清晰、风格统一且边界可控，并通过“运势快看”形成回访场景。后续可扩展：用户历史记录与对比、个性化风格选择、结果卡片模板、以及发布到微信小程序
+                </p>
+              </div>
+
+              <div class="pt-1">
+                <a href="https://www.coze.cn/store/agent/7613671065163743266?bot_id=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-full bg-fuchsia-500 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-fuchsia-400 transition-colors">
+                  体验八字助手（打开 Coze）
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================== About & Contact =================== -->
+      <!-- About & Contact section -->
+      <section id="about" class="py-12 md:py-16 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid gap-8 md:grid-cols-2">
+            <!-- About me -->
+            <div class="space-y-4">
+              <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+                关于我
+              </h2>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                10年+产品策划经验，深耕 VR/AR 与 AI 结合领域；具备从 0 到 1 的 AI 资产管线构建能力，精通 AIGC 工具在音视频、美术生产中的应用；拥有心理学背景，擅长 AI 交互设计与智能体（Agent）情感逻辑构建。
+              </p>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                【求职方向】AI 产品 / AIGC 策略 / AI 工具落地 / 自动化工作流设计等，希望在团队中承担的角色与能带来的价值。
+              </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="space-y-4">
+              <h2 class="text-xl sm:text-2xl font-semibold text-slate-50">
+                联系我
+              </h2>
+              <div class="space-y-2 text-sm text-slate-300">
+                <p>
+                  【邮箱】<span class="font-mono">
+                   tc_luffy@hotmail.com
+                  </span>
+                </p>
+                <p>
+                  【说明】欢迎通过邮件联系我，了解更多项目细节或获取可在线体验的 Demo。
+                </p>
+              </div>
+
+              <!-- WeChat QR placeholder -->
+              <div class="mt-4">
+                <p class="text-sm text-slate-300 mb-2">
+                  【飞书】可以扫码添加飞书，备注“公司+ 姓名”：
+                </p>
+                <div class="inline-flex items-center justify-center rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+                  <img src="feishu.png" class="rounded-xl border border-slate-800 object-contain aspect-square img-hover">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =================== Footer =================== -->
+    <!-- Footer section -->
+    <footer class="border-t border-slate-800 bg-slate-950/95">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <p class="text-[11px] text-slate-500">
+          嵇文彬的 AI 创意与自动化工作流作品集
+        </p>
+      </div>
+    </footer>
+  </div>
+  <div id="imageModal" class="fixed inset-0 z-[100] hidden bg-black/90 cursor-zoom-out flex items-center justify-center p-4" onclick="closeModal()">
+    <img id="modalImage" src="" class="max-w-full max-h-full rounded-lg shadow-2xl transition-transform duration-300">
+  </div>
+  
+  <script>
+    // 打开放大层
+    function openModal(src) {
+      const modal = document.getElementById('imageModal');
+      const modalImg = document.getElementById('modalImage');
+      modal.classList.remove('hidden');
+      modalImg.src = src;
+      document.body.style.overflow = 'hidden'; // 禁止页面滚动
+    }
+  
+    // 关闭放大层
+    function closeModal() {
+      const modal = document.getElementById('imageModal');
+      modal.classList.add('hidden');
+      document.body.style.overflow = ''; // 恢复页面滚动
+    }
+  
+    // 监听所有带 'can-zoom' 类名的图片
+    document.addEventListener('DOMContentLoaded', () => {
+      const images = document.querySelectorAll('.can-zoom');
+      images.forEach(img => {
+        img.style.cursor = 'zoom-in';
+        img.onclick = function() {
+          openModal(this.src);
+        };
+      });
+    });
+  </script>
+</body>
+</html>
